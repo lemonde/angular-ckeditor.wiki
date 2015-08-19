@@ -15,7 +15,6 @@ function rebindConsoleArgsWithPrefix(args, prefix) {
 }
 
 function debugDraggable(scope, misc) {
-  return;
   var args = Array.prototype.slice.call(arguments); // because arguments is not an array
 
   // 1st arg is scope
@@ -28,7 +27,6 @@ function debugDraggable(scope, misc) {
 }
 
 function debugDroppable(scope, misc) {
-  return;
   var args = Array.prototype.slice.call(arguments); // because arguments is not an array
 
   // 1st arg is scope
